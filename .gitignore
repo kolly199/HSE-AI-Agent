@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+HSE_Incident_Investigation_Report.docx
